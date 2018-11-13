@@ -1,0 +1,1 @@
+本文件庫內容取材自 [維基百科](https://zh.wikipedia.org/) 與 [古騰堡計畫](http://www.gutenberg.org/) 由 [陳鍾誠](https://www.nqu.edu.tw/educsie/index.php?act=blog&code=list&ids=4) 使用 [有道翻譯](http://fanyi.youdao.com/) 後修改而成，採用 [CC: BY-SA](https://creativecommons.org/licenses/by-sa/3.0/) 授權
