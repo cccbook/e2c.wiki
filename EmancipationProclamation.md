@@ -1,6 +1,7 @@
 # 解放奴隸宣言
 
 > 背景參考： [維基百科:解放奴隸宣言](https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%A5%B4%E9%9A%B8%E5%AE%A3%E8%A8%80)
+> 
 > 文章來源： https://en.wikisource.org/wiki/Proclamation_95
 
 # 林肯:最後的解放奴隷宣言，1863年
