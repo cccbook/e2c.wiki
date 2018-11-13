@@ -4,6 +4,7 @@
 * [英國大憲章](MegaCarta)
 * [英國權利法案](BillOfRight)
 * [95條論綱](95These)
+* [東印度公司特許狀](EastIndianCompany)
 * [五月花號公約](MayFlower)
 * [美國獨立宣言](UsIndependence)
 * [共產黨宣言](CommunistManifesto)
