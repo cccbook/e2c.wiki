@@ -2,7 +2,7 @@
 
 > 背景參考： [維基百科:路易斯安那購地](https://zh.wikipedia.org/wiki/%E8%B7%AF%E6%98%93%E6%96%AF%E5%AE%89%E9%82%A3%E8%B3%BC%E5%9C%B0)
 > 
-> 以下文章翻譯自： https://www.archives.gov/exhibits/american_originals/louistxt.html
+> 以下文章翻譯來源： https://www.archives.gov/exhibits/american_originals/louistxt.html
 
 ## 合約：路易斯安那州購買
 
