@@ -27,6 +27,7 @@
 * [日內瓦公約](GenevaConventions)
 * [羅馬條約](TreatyRome)
 * [我有一個夢](HaveDream)
+* [民主在美國](DemocracyAmerica)
 * [東京灣決議案](GulfTonkin)
 * [二加四條約](GermanyFinal)
 * [狹義相對論](Relativity1905)
